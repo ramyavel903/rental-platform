@@ -1,0 +1,40 @@
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Uploaded user files
+backend/uploads/*
+
+# Build files
+frontend/build/
+frontend/dist/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+
+
+node_modules/
+**/node_modules/
+
+.env
+**/.env
+
+frontend/build/
+frontend/dist/
+
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+*.log

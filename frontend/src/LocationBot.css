@@ -1,0 +1,53 @@
+.location-bot {
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #dbe3ee;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #0000000d;
+}
+
+.location-bot h2 {
+  color: #1e3a5f;
+}
+
+.location-bot form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.location-bot input {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+}
+
+.location-bot button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.location-bot button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.location-result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f0fdf4;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.location-result a {
+  color: #1d4ed8;
+}

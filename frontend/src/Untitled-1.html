@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Awareness Demo</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8eef5;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .login-box {
+            background: white;
+            padding: 25px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input, button {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+        }
+
+        button {
+            background: #2457a7;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Security Awareness Demo</h2>
+        <p>Sample login page for lab demonstration</p>
+
+        <form id="demoForm">
+            <input type="text" placeholder="Dummy username"
+                   required>
+            <input type="password" placeholder="Dummy password"
+                   required>
+            <button type="submit">Test Login</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        document.getElementById("demoForm")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+                document.getElementById("message").textContent =
+                    "Demo completed. Never enter real credentials on an untrusted page.";
+            });
+    </script>
+</body>
+</html>
