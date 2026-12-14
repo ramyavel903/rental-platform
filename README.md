@@ -6,7 +6,7 @@ Rental Property Platform should allow owners to list properties, tenants to
 search/filter/book viewings, while administrators verify listings and manage
 disputes."*
 
-## Tech Stack (as specified)
+## Tech Stack 
 | Layer | Technology | Purpose |
 |---|---|---|
 | Frontend | React.js + Bootstrap 5 | Component-based, responsive UI |
